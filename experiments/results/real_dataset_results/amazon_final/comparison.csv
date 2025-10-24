@@ -1,0 +1,5 @@
+Baseline,MSE Improvement (Rating),MSE Improvement (Price),R² Improvement (Rating),R² Improvement (Price)
+NoRouting,-2344378667377330005596627271680.0%,-261249630066492914923261132800.0%,+0.0%,+0.0%
+RandomForest,-4898.7%,-77.6%,-4898.7%,-77.6%
+NumericOnly,-195574011927829941406824723906560.0%,-166852411621734664718335550160896.0%,+0.0%,+0.0%
+TextOnly,+76.8%,+86.1%,+76.8%,+86.1%
